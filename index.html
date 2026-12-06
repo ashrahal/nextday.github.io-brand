@@ -19,6 +19,7 @@
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
+[hidden]{display:none!important}
 a{color:inherit}
 .band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -331,7 +332,7 @@ const render=()=>{
   if(!rows.length){$('#lib').innerHTML=`<div class="empty">No Drive files yet.${canAdd?' Paste a link above to add the first one.':''}</div>`;return}
   $('#lib').innerHTML=list.map(r=>{
     const [label,col,icon]=kind(r.mime,r.url),link=/^https:\/\//.test(r.url||'')?r.url:'#';
-    const name=r.note||r.title||'Drive file',sub=[r.category,label,r.note&&r.title&&r.title.trim()!==r.note?r.title.trim():'',fmtSize(r.size)].filter(Boolean).join(' · ');
+    const name=r.note||r.title||'Drive file',sub=[r.category,label,r.note&&r.title&&r.title.trim().toLowerCase()!==r.note.trim().toLowerCase()?r.title.trim():'',fmtSize(r.size)].filter(Boolean).join(' · ');
     return `<div style="display:flex;gap:6px;align-items:center"><a class="asset" style="flex:1;min-width:0" href="${esc(link)}" target="_blank" rel="noopener"><span class="ic" style="background:${col}">${icon}</span><span class="meta"><b>${esc(name)}</b><span>${esc(sub)}</span></span><span class="go">Open</span></a>${canAdd&&db?`<button class="x" data-del="${esc(r.id)}" aria-label="Remove ${esc(name)}">Remove</button>`:''}</div>`;
   }).join('');
 };
