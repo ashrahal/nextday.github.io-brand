@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NextDay Brand Guidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday brand book for one designer: confident, practical, numbers first
+   IDEA   the printed brand manual NextDay would hand an agency, set in its own red and Inter Black
+   PICTURE the logo mark drawn huge on a red field with its clear-space construction
+   COLOUR brand red #D83241 in full-bleed fields, ink #111827, white; grey #6A7282 for notes
+   TYPE   Inter 900 display + Inter text, Tajawal for Arabic, exactly as the website
+   LAYOUT red band: title and facts left, construction drawing right; sections as full-width ruled bands; stacked on phones */
+:root{color-scheme:light dark;--red:#D83241;--red2:#C02938;--bg:light-dark(#ffffff,#0e1117);--ink:light-dark(#111827,#f3f4f6);--mute:light-dark(#6A7282,#9ca3af);--line:light-dark(#E5E7EB,#262b35);--surf:light-dark(#FAFAFA,#161a22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);font-weight:900}
+h2{font-size:clamp(30px,4vw,44px);font-weight:900;margin-bottom:10px}
+h3{font-size:19px;font-weight:800;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{color:var(--mute);font-size:17px;margin-bottom:28px}
+.hero{background:var(--red);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero p{font-size:18px;opacity:.95}
+.hero img{width:200px;margin-bottom:28px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:28px;background:rgba(255,255,255,.25);border-radius:14px;overflow:hidden}
+.facts div{background:var(--red);padding:12px 14px}
+.facts b{display:block;font-size:20px;font-weight:900}
+.facts span{font-size:13px;opacity:.9}
+.fig{position:relative;min-height:380px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--surf);outline:none}
+section{border-bottom:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:20px}
+.tile{border-radius:20px;display:grid;place-items:center;min-height:180px;padding:28px}
+.tile img{width:min(260px,80%)}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.donts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.donts .tile{min-height:120px;position:relative;background:var(--surf);border:1px solid var(--line)}
+.donts .tile::after{content:"";position:absolute;inset:12px;background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--red) 50%,transparent calc(50% + 1.5px))}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.chip{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg)}
+.chip i{display:block;height:92px}
+.chip div{padding:10px 12px;font-size:13px}
+.chip b{display:block;font-size:15px}
+.chip button{margin-top:6px}
+.ratio{display:flex;height:44px;border-radius:12px;overflow:hidden;margin:22px 0 6px;border:1px solid var(--line)}
+.note{border-inline-start:4px solid var(--red);padding:10px 14px;background:var(--surf);border-radius:0 12px 12px 0;font-size:15px;margin:16px 0}
+.spec{font-weight:900;font-size:clamp(34px,5.5vw,64px);line-height:1.02;letter-spacing:-.03em}
+.ar{font-family:Tajawal,sans-serif;direction:rtl;text-align:right}
+.ar.spec{letter-spacing:0;line-height:1.2}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--mute);font-size:13px}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.btn{appearance:none;border:0;background:var(--red);color:#fff;font:700 15px Inter,sans-serif;border-radius:999px;padding:13px 24px;cursor:pointer;min-height:44px}
+.btn:hover{background:var(--red2)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid color-mix(in srgb,var(--red) 50%,transparent);outline-offset:2px}
+.ghost{appearance:none;background:transparent;border:1px solid var(--line);color:var(--ink);font:600 13px Inter,sans-serif;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+.ghost:hover{border-color:var(--ink)}
+.photo{border-radius:20px;overflow:hidden;background:#fff;aspect-ratio:4/3}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo.plate img{object-fit:contain;padding:16px}
+ul{padding-inline-start:20px;margin:0}
+li{margin-bottom:6px}
+.do b{color:#10B981}.dont b{color:var(--red)}
+form.add{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.4fr) auto;gap:10px;align-items:end}
+label{font-size:13px;font-weight:600;display:block;margin-bottom:4px}
+input,select{width:100%;font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:44px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.asset{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--bg);text-decoration:none;min-height:60px}
+a.asset:hover{border-color:var(--ink)}
+.ic{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:#fff;font:800 10px Inter,sans-serif;letter-spacing:.02em}
+.ic svg{width:20px;height:20px}
+.meta{flex:1;display:flex;flex-direction:column;line-height:1.3}
+.meta b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta span{font-size:12.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.go{flex:none;font-size:13px;font-weight:700;color:var(--red)}
+.x{flex:none;appearance:none;border:0;background:none;color:var(--mute);font-size:13px;cursor:pointer;padding:8px;border-radius:8px;min-height:36px}
+.x:hover{color:var(--red);background:var(--surf)}
+details.how{margin-top:18px;font-size:15px}
+details.how summary{cursor:pointer;font-weight:700}
+details.how pre{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px}
+.status{font-size:14px;color:var(--mute);min-height:20px;margin-top:10px}
+.empty{border:2px dashed var(--line);border-radius:18px;padding:28px;text-align:center;color:var(--mute)}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.donts{grid-template-columns:repeat(2,minmax(0,1fr))}form.add{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:720px){.hero .wrap,.grid2,.grid3{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+@media(max-width:600px){form.add{grid-template-columns:minmax(0,1fr)}.facts b{font-size:17px}table{font-size:13px}th,td{padding:8px 4px}}
+@media(prefers-reduced-motion:no-preference){.asset{animation:in .3s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <img src="img/wordmark-on-dark.png" alt="NextDay wordmark" style="background:#000;border-radius:8px;padding:8px 10px">
+      <h1>NextDay brand guidelines</h1>
+      <p>The rules for marketing work, in Figma, Adobe or anything else. Every colour, font and line of copy here comes from the live website as of December 2026, so ads and posts look like the product.</p>
+      <div class="facts">
+        <div><b>#D83241</b><span>Brand red</span></div>
+        <div><b>Inter</b><span>English type</span></div>
+        <div><b>Tajawal</b><span>Arabic type</span></div>
+      </div>
+    </div>
+    <div class="fig" aria-label="Logo mark with its clear-space construction"><svg id="mark"></svg></div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#logo">Logo</a><a href="#colour">Colour</a><a href="#type">Type</a><a href="#shape">Buttons and cards</a><a href="#photo">Photography</a><a href="#voice">Voice and copy</a><a href="#formats">Formats</a><a href="#library">Asset library</a>
+</div></nav>
+
+<section id="logo" class="band"><div class="wrap">
+  <h2>Logo: use the files, never retype them</h2>
+  <p class="lead">Two pieces: the wordmark (NEXT DAY with the red X) and the mark (the red and white chevrons used as the app icon and favicon). The red X stays red on every background.</p>
+  <div class="grid3">
+    <div><div class="tile" style="background:#000"><img src="img/wordmark-on-dark.png" alt="Wordmark on black"></div><div class="cap">On black or dark photos: white letters, red X.</div></div>
+    <div><div class="tile" style="background:#fff;border:1px solid var(--line)"><img src="img/wordmark-on-light.png" alt="Wordmark on white"></div><div class="cap">On white: ink #111827 letters, red X.</div></div>
+    <div><div class="tile" style="background:var(--surf);border:1px solid var(--line);gap:18px;grid-auto-flow:column"><svg viewBox="0 0 36 28" width="84" aria-label="Mark on light"><use href="#m-dark"/></svg><svg viewBox="0 0 36 28" width="84" style="background:#111827;border-radius:12px;padding:10px;box-sizing:content-box" aria-label="Mark on dark"><use href="#m-light"/></svg></div><div class="cap">Mark: dark chevrons on light, white chevrons on dark.</div></div>
+  </div>
+  <div class="grid2" style="margin-top:24px">
+    <div class="card"><h3>Clear space and size</h3><p>Keep empty space around the logo at least the height of the X on every side. Smallest sizes: wordmark 96 px wide on screen (25 mm in print), mark 24 px.</p><p class="cap">Proposed rule: the website doesn't set one.</p></div>
+    <div class="card"><h3>Files</h3><p>The website only has the mark as a vector. The wordmark is a 307 px PNG, fine for social posts but not for print. Put the master AI/SVG/PDF logo files in the asset library below and they'll appear here.</p><button class="ghost" data-copy="svg">Copy mark SVG</button></div>
+  </div>
+  <div class="donts" aria-label="Logo don'ts">
+    <div><div class="tile"><svg viewBox="0 0 36 28" width="70" style="transform:scaleX(1.6)"><use href="#m-dark"/></svg></div><div class="cap">Don't stretch or squash it</div></div>
+    <div><div class="tile"><svg viewBox="0 0 36 28" width="70" style="filter:hue-rotate(140deg)"><use href="#m-dark"/></svg></div><div class="cap">Don't recolour the red</div></div>
+    <div><div class="tile"><svg viewBox="0 0 36 28" width="70" style="transform:rotate(-18deg)"><use href="#m-dark"/></svg></div><div class="cap">Don't rotate it</div></div>
+    <div><div class="tile" style="background:repeating-linear-gradient(45deg,#d83241 0 10px,#f59e0b 10px 20px)"><svg viewBox="0 0 36 28" width="70"><use href="#m-light"/></svg></div><div class="cap">Don't put it on busy colour</div></div>
+  </div>
+</div></section>
+
+<section id="colour" class="band"><div class="wrap">
+  <h2>Colour: red leads, white gives it room</h2>
+  <p class="lead">Click any value to copy it. These are the colours the website code uses most, grouped by job.</p>
+  <div class="sw" id="sw"></div>
+  <div class="ratio" aria-label="Suggested colour balance"><i style="flex:60;background:#fff"></i><i style="flex:22;background:#111827"></i><i style="flex:12;background:#D83241"></i><i style="flex:6;background:#E5E7EB"></i></div>
+  <div class="cap">Suggested balance for a layout: about 60% white, 22% ink, 12% red, 6% grey. Red is for the call to action, the price or the one word that matters.</div>
+  <div class="note"><b>One red: #D83241.</b> It matches the logo and the website theme. The brighter #E31E24 in some site screens is not a brand colour: never use it in marketing.</div>
+  <div style="margin-top:12px"><button class="ghost" data-copy="palette">Copy palette as text</button> <button class="ghost" data-copy="css">Copy as CSS variables</button></div>
+</div></section>
+
+<section id="type" class="band"><div class="wrap">
+  <h2>Type: Inter for English, Tajawal for Arabic</h2>
+  <p class="lead">Both are free Google Fonts. Download them from <a href="https://fonts.google.com/specimen/Inter">fonts.google.com/specimen/Inter</a> and <a href="https://fonts.google.com/specimen/Tajawal">fonts.google.com/specimen/Tajawal</a>.</p>
+  <div class="grid2">
+    <div class="card"><div class="spec">High Protein<br>Meals For<br><span style="color:var(--red)">Muscle Gain</span></div><div class="cap">Inter Black 900, line height 1.05, tracking −2%.</div></div>
+    <div class="card"><div class="ar spec" style="font-weight:800">بروتين عالي<br>وجبات من اجل<br><span style="color:var(--red)">بناء العضلات</span></div><div class="cap">Tajawal ExtraBold 800, line height 1.2, no tracking.</div></div>
+  </div>
+  <div class="scroll" style="margin-top:24px"><table>
+    <thead><tr><th>Style</th><th>English</th><th>Arabic</th><th>Size (social 1080 px)</th><th>Use</th></tr></thead>
+    <tbody>
+      <tr><td>Display</td><td>Inter 900</td><td>Tajawal 800</td><td class="n">96–140 px</td><td>The one big headline</td></tr>
+      <tr><td>Heading</td><td>Inter 800</td><td>Tajawal 700</td><td class="n">56–72 px</td><td>Section or slide titles</td></tr>
+      <tr><td>Sub-heading</td><td>Inter 700</td><td>Tajawal 700</td><td class="n">36–44 px</td><td>Price, offer line</td></tr>
+      <tr><td>Body</td><td>Inter 400–500</td><td>Tajawal 500</td><td class="n">28–32 px</td><td>Short supporting text</td></tr>
+      <tr><td>Small print</td><td>Inter 600</td><td>Tajawal 500</td><td class="n">22–24 px</td><td>Terms, “pause or cancel anytime”</td></tr>
+    </tbody>
+  </table></div>
+  <p class="cap">Arabic needs about 10–15% more height than English at the same size. Set Arabic layouts right-to-left and mirror the layout, not the logo.</p>
+</div></section>
+
+<section id="shape" class="band"><div class="wrap">
+  <h2>Buttons and cards: round and soft</h2>
+  <p class="lead">The site uses pill-shaped buttons and cards with 16–24 px corners and a faint shadow. Use the same shapes in ads so a tap leads somewhere that looks the same.</p>
+  <div class="grid3">
+    <div class="card" style="display:grid;gap:12px;align-content:start"><button class="btn" type="button">See the plans</button><button class="btn" type="button" style="font-family:Tajawal,sans-serif">اطلع على الخطط</button><div class="cap">Call to action: red pill, white bold text, full radius.</div></div>
+    <div class="card" style="background:var(--bg);border-radius:24px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px -12px rgba(0,0,0,.12)"><h3>3-day trial</h3><p style="margin:0">Full menu sample</p><p style="font-weight:900;font-size:26px;color:var(--red);margin:8px 0 0">SAR 19<span style="font-size:15px;color:var(--mute);font-weight:600"> / meal</span></p><div class="cap">Card: 24 px radius, white, soft shadow.</div></div>
+    <div class="card"><table><tbody><tr><td>Button radius</td><td class="n">999 px</td></tr><tr><td>Card radius</td><td class="n">16–24 px</td></tr><tr><td>Shadow</td><td class="n">0 8 24 −12, 8%</td></tr><tr><td>Button padding</td><td class="n">14 × 28 px</td></tr></tbody></table></div>
+  </div>
+</div></section>
+
+<section id="photo" class="band"><div class="wrap">
+  <h2>Photography: real food, real hands, warm light</h2>
+  <p class="lead">There are two styles on the website. Every lifestyle shot shows the packaging with the round black NEXT DAY sticker.</p>
+  <div class="grid2">
+    <div><div class="grid2" style="gap:12px"><div class="photo plate"><img src="img/plate-1.jpg" alt="Meal plated, shot from above on white"></div><div class="photo plate"><img src="img/plate-2.jpg" alt="Second plated meal from above"></div></div><h3 style="margin-top:14px">1. Menu: straight down, cut out</h3><p>Top-down, on a white plate, background removed. Herbs and sides arranged around the plate. Used for menu items and macros.</p></div>
+    <div><div class="grid2" style="gap:12px"><div class="photo"><img src="img/life-1.jpg" alt="Hands packing NextDay boxes into the branded bag"></div><div class="photo"><img src="img/life-2.jpg" alt="Person holding a NextDay meal box"></div></div><h3 style="margin-top:14px">2. Lifestyle: close, warm, in use</h3><p>Natural warm light, wood or neutral backgrounds, a person's hands or body cropped close. The meal and the logo sticker are sharp.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:20px">
+    <div class="card do"><b>Do</b><ul><li>Show protein clearly: grilled chicken, beef and eggs up front</li><li>Keep the logo sticker on the lid towards the camera</li><li>Leave space on one side for the headline</li></ul></div>
+    <div class="card dont"><b>Don't</b><ul><li>Use stock photos of food that isn't on the menu</li><li>Use cold blue light or heavy filters</li><li>Show faces in place of the food as the subject</li></ul></div>
+  </div>
+</div></section>
+
+<section id="voice" class="band"><div class="wrap">
+  <h2>Voice: confident, practical, numbers first</h2>
+  <p class="lead">Talk to someone who trains. Lead with the result (muscle, protein, time saved), then the proof (grams, price, fresh daily). Short sentences. Arabic is written in its own words, not translated word for word.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Message</th><th>English (website)</th><th>Arabic (website)</th></tr></thead>
+    <tbody id="copy"></tbody>
+  </table></div>
+  <div class="note">Check prices and offers with the team before each campaign. These lines are copied from the website and change with promotions.</div>
+</div></section>
+
+<section id="formats" class="band"><div class="wrap">
+  <h2>Formats: common sizes and safe zones</h2>
+  <p class="lead">Set up Figma frames or Adobe artboards at these sizes. Keep the logo, headline and price inside the safe area.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Placement</th><th>Size (px)</th><th>Safe area</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Instagram / TikTok story or reel</td><td class="n">1080 × 1920</td><td class="n">top 250, bottom 340</td><td>App buttons cover the bottom</td></tr>
+      <tr><td>Instagram feed, portrait</td><td class="n">1080 × 1350</td><td class="n">60 all sides</td><td>Best for feed reach</td></tr>
+      <tr><td>Instagram feed, square</td><td class="n">1080 × 1080</td><td class="n">60 all sides</td><td>Carousels</td></tr>
+      <tr><td>Snapchat ad</td><td class="n">1080 × 1920</td><td class="n">top 150, bottom 250</td><td>Big in Saudi Arabia</td></tr>
+      <tr><td>X / link preview</td><td class="n">1200 × 628</td><td class="n">40 all sides</td><td>Matches the site's share image</td></tr>
+      <tr><td>Website hero</td><td class="n">1920 × 1080</td><td class="n">centre 1240 wide</td><td>Phone crop shows the centre</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="library" class="band"><div class="wrap">
+  <h2>Asset library: files live on Google Drive</h2>
+  <p class="lead">Logos, templates, photos and print files. Everything stays on Google Drive; click a file to open it there. If Drive asks for access, ask for it with the Google account the files were shared with.</p>
+  <form class="add" id="add" hidden>
+    <div><label for="f-url">Google Drive link</label><input id="f-url" type="url" placeholder="https://drive.google.com/…" required></div>
+    <div><label for="f-cat">Category</label><select id="f-cat"></select></div>
+    <div><label for="f-note">Label</label><input id="f-note" type="text" maxlength="140" placeholder="e.g. Ramadan 2027 story template"></div>
+    <button class="btn" type="submit" id="f-go">Add</button>
+  </form>
+  <div class="status" id="st" role="status"></div>
+  <div class="filters" id="flt"></div>
+  <div class="lib" id="lib"></div>
+  <details class="how" id="how" hidden><summary>Publish this list to the public site</summary><p>The public page reads <code>links.json</code> in the GitHub repo. Copy the list, then paste it over the file's contents on GitHub and commit.</p><p><button class="ghost" type="button" id="exp">Copy links.json</button> <a class="ghost" style="text-decoration:none" href="https://github.com/ashrahal/nextday.github.io-brand/edit/main/links.json" target="_blank" rel="noopener">Edit links.json on GitHub</a></p></details>
+</div></section>
+
+<footer class="band"><div class="wrap">Source: NextDay website code (Tailwind theme, homepage copy and assets), December 2026. Rules marked “proposed” are suggestions to confirm with the team.</div></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="m-dark" viewBox="0 0 36 28"><path d="M10.5074 0.0195312H1.03557L12.6775 13.4556L0 27.9997H9.8676L22.7166 13.1917L11.0549 0.0195312H10.5074Z" fill="#D83241"/><path d="M24.7167 0L34.3534 0.0197872L24.189 11.5364L19.1299 6.28597L24.7167 0Z" fill="#1a1a1a"/><path d="M25.7061 27.9994H35.4747L24.1626 14.8008L19.1299 20.4272L25.7061 27.9994Z" fill="#1a1a1a"/></symbol>
+  <symbol id="m-light" viewBox="0 0 36 28"><path d="M10.5074 0.0195312H1.03557L12.6775 13.4556L0 27.9997H9.8676L22.7166 13.1917L11.0549 0.0195312H10.5074Z" fill="#D83241"/><path d="M24.7167 0L34.3534 0.0197872L24.189 11.5364L19.1299 6.28597L24.7167 0Z" fill="#fff"/><path d="M25.7061 27.9994H35.4747L24.1626 14.8008L19.1299 20.4272L25.7061 27.9994Z" fill="#fff"/></symbol>
+</svg>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const status=t=>{$('#st').textContent=t||''};
+
+/* ---------- hero construction drawing ---------- */
+const P=['M10.5074 0.0195312H1.03557L12.6775 13.4556L0 27.9997H9.8676L22.7166 13.1917L11.0549 0.0195312H10.5074Z','M24.7167 0L34.3534 0.0197872L24.189 11.5364L19.1299 6.28597L24.7167 0Z','M25.7061 27.9994H35.4747L24.1626 14.8008L19.1299 20.4272L25.7061 27.9994Z'];
+const svg=$('#mark');
+const drawMark=()=>{
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const pad=Math.max(28,Math.min(W,H)*.14);
+  const s=Math.min((W-pad*2)/36,(H-pad*2)/28)*.6,mw=36*s,mh=28*s,x=(W-mw)/2,y=(H-mh)/2,cs=mh*.42;
+  const lab=(tx,ty,t)=>`<text x="${tx}" y="${ty}" fill="#fff" font-size="13" font-weight="600" text-anchor="middle" opacity=".9">${t}</text>`;
+  svg.innerHTML=`
+  <rect x="${x-cs}" y="${y-cs}" width="${mw+cs*2}" height="${mh+cs*2}" rx="${cs*.5}" fill="#111827"/>
+  <rect x="${x}" y="${y}" width="${mw}" height="${mh}" fill="none" stroke="#fff" stroke-opacity=".35" stroke-dasharray="3 5"/>
+  <rect x="${x+mw}" y="${y-cs}" width="${cs}" height="${cs}" fill="#fff" fill-opacity=".12"/>
+  ${lab(x+mw/2,y-cs-14,'Keep this space clear on every side')}
+  <g transform="translate(${x} ${y}) scale(${s})"><path d="${P[0]}" fill="#D83241"/><path d="${P[1]}" fill="#fff"/><path d="${P[2]}" fill="#fff"/></g>
+  ${W>420?lab(x+mw/2,y+mh+cs+26,'On brand red, place the mark on an ink tile so the red chevron stays red'):''}`;
+};
+const ro=new ResizeObserver(drawMark);ro.observe(svg);
+
+/* ---------- colours ---------- */
+const COLS=[
+ ['Brand red','#D83241','Logo X, buttons, price, key word'],
+ ['Red pressed','#C02938','Hover and pressed states'],
+ ['Ink','#111827','Headlines and body text'],
+ ['Deep navy','#0F172B','Dark backgrounds'],
+ ['Grey text','#6A7282','Secondary text, small print'],
+ ['Line','#E5E7EB','Dividers and borders'],
+ ['Surface','#FAFAFA','Light panels and cards'],
+ ['White','#FFFFFF','Main background'],
+ ['Success green','#10B981','App ticks and success only'],
+];
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(', ');
+$('#sw').innerHTML=COLS.map(([n,h,u])=>`<div class="chip"><i style="background:${h};${h==='#FFFFFF'||h==='#FAFAFA'?'border-bottom:1px solid var(--line)':''}"></i><div><b>${n}</b>${h} · RGB ${rgb(h)}<br><span style="color:var(--mute)">${u}</span><br><button class="ghost" data-hex="${h}">Copy ${h}</button></div></div>`).join('');
+
+/* ---------- copy ---------- */
+const COPY=[
+ ['Headline','High Protein Meals For Muscle Gain','بروتين عالي، وجبات من اجل بناء العضلات'],
+ ['Promise','We deliver chef-crafted, high-protein meals designed to fuel your workout and hit your goals, fresh every day.','نقدم لك وجبات غنية بالبروتين ومصممة بعناية لتعزيز تمارينك وتحقيق أهدافك، طازجة يوميًا.'],
+ ['Call to action','See the plans','اطلع على الخطط'],
+ ['Price','Starting from SAR 19/meal','تبدأ من ١٩ ريال / وجبة'],
+ ['Reassurance','Pause or cancel anytime','إلغاء أو إيقاف مؤقت في أي وقت'],
+ ['Trial','3-day trial full menu sample','تجربة ٣ أيام عينه كامله من القائمه'],
+ ['Care line','We care about every detail, from calories and protein to ingredient quality.','نحن نهتم بكل التفاصيل، من السعرات الحرارية والبروتين إلى جودة المكونات.'],
+];
+$('#copy').innerHTML=COPY.map(([k,e,a])=>`<tr><td><b>${k}</b></td><td>${e}</td><td class="ar">${a}</td></tr>`).join('');
+
+/* ---------- copy buttons ---------- */
+const SVG=`<svg width="36" height="28" viewBox="0 0 36 28" xmlns="http://www.w3.org/2000/svg">${P.map((d,i)=>`<path d="${d}" fill="${i?'#1a1a1a':'#D83241'}"/>`).join('')}</svg>`;
+const texts={svg:SVG,palette:COLS.map(c=>`${c[0]}: ${c[1]}`).join('\n'),css:':root{\n'+COLS.map(c=>`  --nd-${c[0].toLowerCase().replace(/[^a-z]+/g,'-').replace(/-$/,'')}: ${c[1]};`).join('\n')+'\n}'};
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-copy],[data-hex]');if(!b)return;
+  const t=b.dataset.hex||texts[b.dataset.copy];const old=b.textContent;
+  try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Select and copy: '+t.slice(0,40)}
+  setTimeout(()=>{b.textContent=old},1600);
+});
+
+/* ---------- asset library ---------- */
+const CATS=['Logos','Templates','Campaigns','Photos','Fonts','References','Other'];
+let rows=[],filter='All',canAdd=false,db=null;
+$('#f-cat').innerHTML=CATS.map(c=>`<option>${c}</option>`).join('');
+const idFrom=u=>{const m=String(u).match(/\/d\/([\w-]{10,})|[?&]id=([\w-]{10,})|\/folders\/([\w-]{10,})/);return m?(m[1]||m[2]||m[3]):null};
+const FOLDER='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h4l2 2.5h7A2.5 2.5 0 0 1 21 9v8.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/></svg>';
+const kind=(m,u)=>{m=String(m||'');if(m.includes('folder')||/\/folders\//.test(u))return['Folder','#111827',FOLDER];
+  const t=m.startsWith('image/')?'IMG':m.includes('pdf')?'PDF':m.startsWith('video/')?'VID':m.includes('presentation')?'PPT':m.includes('document')?'DOC':m.includes('spreadsheet')?'XLS':m.includes('font')?'FONT':m.includes('photoshop')?'PSD':m.includes('illustrator')||m.includes('postscript')?'AI':'FILE';
+  return[t==='IMG'?'Image':t==='VID'?'Video':t,t==='PDF'?'#D83241':'#6A7282',t]};
+const fmtSize=b=>!b?'':b>1048576?(b/1048576).toFixed(1)+' MB':Math.round(b/1024)+' KB';
+const renderFilters=()=>{
+  const used=['All',...CATS.filter(c=>rows.some(r=>r.category===c))];
+  $('#flt').innerHTML=rows.length>3?used.map(c=>`<button class="ghost" aria-pressed="${c===filter}" data-f="${esc(c)}">${esc(c)}${c==='All'?'':' ('+rows.filter(r=>r.category===c).length+')'}</button>`).join(''):'';
+};
+const render=()=>{
+  renderFilters();
+  const list=rows.filter(r=>filter==='All'||r.category===filter);
+  if(!rows.length){$('#lib').innerHTML=`<div class="empty">No Drive files yet.${canAdd?' Paste a link above to add the first one.':''}</div>`;return}
+  $('#lib').innerHTML=list.map(r=>{
+    const [label,col,icon]=kind(r.mime,r.url),link=/^https:\/\//.test(r.url||'')?r.url:'#';
+    const name=r.note||r.title||'Drive file',sub=[r.category,label,r.note&&r.title&&r.title.trim()!==r.note?r.title.trim():'',fmtSize(r.size)].filter(Boolean).join(' · ');
+    return `<div style="display:flex;gap:6px;align-items:center"><a class="asset" style="flex:1;min-width:0" href="${esc(link)}" target="_blank" rel="noopener"><span class="ic" style="background:${col}">${icon}</span><span class="meta"><b>${esc(name)}</b><span>${esc(sub)}</span></span><span class="go">Open</span></a>${canAdd&&db?`<button class="x" data-del="${esc(r.id)}" aria-label="Remove ${esc(name)}">Remove</button>`:''}</div>`;
+  }).join('');
+};
+$('#flt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){filter=b.dataset.f;render()}});
+$('#lib').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-del]');if(!b||!db)return;
+  if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Sure?';return}
+  b.disabled=true;
+  try{await db.collection('assets').doc(b.dataset.del).delete();status('Removed from the guide. The file is still on Drive.')}catch(err){status('Could not remove: '+(err?.message||err?.code));b.disabled=false}
+});
+$('#add').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const url=$('#f-url').value.trim(),id=idFrom(url);
+  if(!id||!/^https:\/\/(drive|docs)\.google\.com\//.test(url)){status('That doesn\'t look like a Google Drive link. Copy it from Drive → Share → Copy link.');return}
+  if(rows.some(r=>r.id===id)){status('That file is already in the library.');return}
+  const note=$('#f-note').value.trim();
+  const doc={url,category:$('#f-cat').value,note,title:note||'Drive file',mime:url.includes('/folders/')?'application/vnd.google-apps.folder':'',size:0,added:Date.now()};
+  $('#f-go').disabled=true;
+  try{await db.collection('assets').doc(id).set(doc);status('Added. Make sure it is shared with your designer in Drive.');$('#f-url').value='';$('#f-note').value=''}
+  catch(err){status(err?.code==='invalid_argument'?'Only the owner or editors can add files.':'Could not save: '+(err?.message||err?.code))}
+  $('#f-go').disabled=false;
+});
+$('#exp').addEventListener('click',async e=>{
+  const out=JSON.stringify(rows.map(({id,url,category,note,title,mime,size,added})=>({id,url,category,note,title,mime,size,added})),null,2);
+  try{await navigator.clipboard.writeText(out);e.target.textContent='Copied'}catch{e.target.textContent='Copy failed'}
+  setTimeout(()=>{e.target.textContent='Copy links.json'},1600);
+});
+const fromFile=async()=>{
+  try{const r=await fetch('links.json',{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();rows=(Array.isArray(j)?j:[]).sort((a,b)=>(b.added||0)-(a.added||0));render()}
+  catch{status('The file list could not be loaded.')}
+};
+render();
+(async()=>{
+  const cl=window.claude;
+  if(!cl){fromFile();return}                      // public site (GitHub Pages)
+  const [d,u]=await Promise.all([cl.use('db'),cl.use('user')]);
+  db=d;
+  if(!db){fromFile();return}
+  try{canAdd=u?!!(await u.canEdit()):false}catch{canAdd=false}
+  $('#add').hidden=!canAdd;$('#how').hidden=!canAdd;
+  const t=setTimeout(()=>status('The library can\'t be reached yet. It will appear when the connection returns.'),10000);
+  db.collection('assets').orderBy('added','desc').onSnapshot(s=>{
+    if(!s.metadata.fromCache){clearTimeout(t);status('')}
+    rows=s.docs.map(x=>({id:x.id,...x.data()}));render();
+  },err=>{clearTimeout(t);status('Library unavailable ('+err.code+').')});
+})();
+}
+</script>
+</body>
+</html>
